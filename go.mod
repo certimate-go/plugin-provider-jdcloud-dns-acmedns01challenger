@@ -4,6 +4,7 @@ go 1.27.4
 
 require (
 	github.com/certimate-go/certimate v0.4.39-0.20261119031423-3ca654aab25d
+	github.com/go-acme/jdcloud-sdk-go v1.64.0
 	github.com/go-acme/lego/v5 v5.6.0
 	github.com/hashicorp/go-plugin v1.8.0
 )
@@ -11,7 +12,6 @@ require (
 require (
 	github.com/cenkalti/backoff/v5 v5.0.3 // indirect
 	github.com/fatih/color v1.19.0 // indirect
-	github.com/go-acme/jdcloud-sdk-go v1.64.0 // indirect
 	github.com/go-jose/go-jose/v4 v4.1.6 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
 	github.com/gofrs/uuid v4.4.0+incompatible // indirect

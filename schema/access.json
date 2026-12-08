@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "jdcloud",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "accessKeyId",
+        "valueType": "text",
+        "labelKey": "plugin.jdcloud-dns.access.accessKeyId.label",
+        "placeholderKey": "plugin.jdcloud-dns.access.accessKeyId.placeholder",
+        "tooltipKey": "plugin.jdcloud-dns.access.accessKeyId.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "autoComplete": "new-password",
+        "required": true
+      },
+      {
+        "name": "accessKeySecret",
+        "valueType": "secret",
+        "labelKey": "plugin.jdcloud-dns.access.accessKeySecret.label",
+        "placeholderKey": "plugin.jdcloud-dns.access.accessKeySecret.placeholder",
+        "tooltipKey": "plugin.jdcloud-dns.access.accessKeySecret.tooltip",
+        "tooltipHtml": true,
+        "default": "",
+        "secret": true,
+        "autoComplete": "new-password",
+        "required": true
+      }
+    ]
+  }
+}

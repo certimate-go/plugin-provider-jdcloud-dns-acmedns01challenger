@@ -3,5 +3,12 @@
   "plugin.jdcloud-dns.description": "通过 京东云 - 云解析 DNS 完成 ACME DNS-01 验证。",
   "plugin.jdcloud-dns.config.regionId.label": "京东云服务地域 ID",
   "plugin.jdcloud-dns.config.regionId.tooltip": "这是什么？请参阅 <a href=\"https://docs.jdcloud.com/cn/common-declaration/api/introduction\" target=\"_blank\">https://docs.jdcloud.com/cn/common-declaration/api/introduction</a>",
-  "plugin.jdcloud-dns.config.regionId.placeholder": "请输入京东云 DNS 服务地域 ID（例如：cn-north-1）"
+  "plugin.jdcloud-dns.config.regionId.placeholder": "请输入京东云 DNS 服务地域 ID（例如：cn-north-1）",
+  "plugin.jdcloud-dns.access.name": "京东云",
+  "plugin.jdcloud-dns.access.accessKeyId.label": "京东云 AccessKeyID",
+  "plugin.jdcloud-dns.access.accessKeyId.placeholder": "请输入京东云 AccessKeyID",
+  "plugin.jdcloud-dns.access.accessKeyId.tooltip": "这是什么？请参阅 <a href=\"https://docs.jdcloud.com/cn/account-management/accesskey-management\" target=\"_blank\">https://docs.jdcloud.com/cn/account-management/accesskey-management</a>",
+  "plugin.jdcloud-dns.access.accessKeySecret.label": "京东云 AccessKeySecret",
+  "plugin.jdcloud-dns.access.accessKeySecret.placeholder": "请输入京东云 AccessKeySecret",
+  "plugin.jdcloud-dns.access.accessKeySecret.tooltip": "这是什么？请参阅 <a href=\"https://docs.jdcloud.com/cn/account-management/accesskey-management\" target=\"_blank\">https://docs.jdcloud.com/cn/account-management/accesskey-management</a>"
 }
