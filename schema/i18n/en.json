@@ -3,5 +3,12 @@
   "plugin.jdcloud-dns.description": "ACME DNS-01 via JD Cloud - DNS.",
   "plugin.jdcloud-dns.config.regionId.label": "JD Cloud region ID",
   "plugin.jdcloud-dns.config.regionId.tooltip": "For more information, see <a href=\"https://docs.jdcloud.com/en/common-declaration/api/introduction\" target=\"_blank\">https://docs.jdcloud.com/en/common-declaration/api/introduction</a>",
-  "plugin.jdcloud-dns.config.regionId.placeholder": "Please enter JD Cloud DNS region ID (e.g. cn-north-1)"
+  "plugin.jdcloud-dns.config.regionId.placeholder": "Please enter JD Cloud DNS region ID (e.g. cn-north-1)",
+  "plugin.jdcloud-dns.access.name": "JD Cloud",
+  "plugin.jdcloud-dns.access.accessKeyId.label": "JD Cloud AccessKeyID",
+  "plugin.jdcloud-dns.access.accessKeyId.placeholder": "Please enter JD Cloud AccessKeyID",
+  "plugin.jdcloud-dns.access.accessKeyId.tooltip": "For more information, see <a href=\"https://docs.jdcloud.com/en/account-management/accesskey-management\" target=\"_blank\">https://docs.jdcloud.com/en/account-management/accesskey-management</a>",
+  "plugin.jdcloud-dns.access.accessKeySecret.label": "JD Cloud AccessKeySecret",
+  "plugin.jdcloud-dns.access.accessKeySecret.placeholder": "Please enter JD Cloud AccessKeySecret",
+  "plugin.jdcloud-dns.access.accessKeySecret.tooltip": "For more information, see <a href=\"https://docs.jdcloud.com/en/account-management/accesskey-management\" target=\"_blank\">https://docs.jdcloud.com/en/account-management/accesskey-management</a>"
 }
